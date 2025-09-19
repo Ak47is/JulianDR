@@ -81,6 +81,10 @@ A production-quality, premium portfolio and blog website for Julian D Rozario, D
 
 5. **Start development server:**
    ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or for Create React App:
    npm start
    # or
    yarn start
@@ -90,6 +94,18 @@ A production-quality, premium portfolio and blog website for Julian D Rozario, D
    ```
    http://localhost:3000
    ```
+
+### Quick Start Commands
+```bash
+# Install dependencies and start development server
+cd frontend && yarn install && yarn start
+
+# Build for production
+yarn build
+
+# Preview production build locally
+yarn build && npx serve -s build
+```
 
 ## 🎯 Available Pages
 
