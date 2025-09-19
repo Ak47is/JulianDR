@@ -60,7 +60,7 @@ const About: React.FC = () => {
 
   if (loading) {
     return (
-      <Layout>
+      <Layout className="min-h-screen bg-gray-900">
         <div className="min-h-screen flex items-center justify-center">
           <motion.div
             className="flex items-center space-x-4"
@@ -90,18 +90,18 @@ const About: React.FC = () => {
 
   if (!author) {
     return (
-      <Layout>
+      <Layout className="min-h-screen bg-gray-900">
         <div className="min-h-screen flex items-center justify-center">
-          <p className="text-gray-600">Unable to load author information.</p>
+          <p className="text-gray-400">Unable to load author information.</p>
         </div>
       </Layout>
     );
   }
 
   return (
-    <Layout>
+    <Layout className="bg-gray-900">
       {/* Hero Section */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-purple-50 to-pink-50">
+      <section className="pt-32 pb-16 bg-gradient-to-br from-gray-900 via-purple-900/20 to-gray-900">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Content */}
@@ -111,16 +111,16 @@ const About: React.FC = () => {
               transition={{ duration: 0.6 }}
             >
               <h1 
-                className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6"
+                className="text-4xl lg:text-5xl font-bold text-white mb-6"
                 style={{ fontFamily: 'Playfair Display' }}
               >
                 About {author.name}
               </h1>
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+              <p className="text-xl text-purple-300 mb-8 leading-relaxed">
                 {author.title}
               </p>
-              <div className="prose prose-lg text-gray-700 max-w-none">
-                <p>{author.bio}</p>
+              <div className="prose prose-lg text-gray-300 max-w-none">
+                <p className="leading-relaxed">{author.bio}</p>
               </div>
 
               {/* Social Links */}
@@ -130,7 +130,7 @@ const About: React.FC = () => {
                     href={author.social.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+                    className="p-3 bg-blue-600/20 hover:bg-blue-600 text-blue-400 hover:text-white rounded-lg transition-all duration-300 backdrop-blur-sm"
                     whileHover={{ scale: 1.1, y: -2 }}
                     aria-label="LinkedIn"
                   >
@@ -142,7 +142,7 @@ const About: React.FC = () => {
                     href={author.social.twitter}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3 bg-blue-400 text-white rounded-lg hover:bg-blue-500 transition-colors"
+                    className="p-3 bg-blue-400/20 hover:bg-blue-400 text-blue-300 hover:text-white rounded-lg transition-all duration-300 backdrop-blur-sm"
                     whileHover={{ scale: 1.1, y: -2 }}
                     aria-label="Twitter"
                   >
@@ -152,7 +152,7 @@ const About: React.FC = () => {
                 {author.social.email && (
                   <motion.a
                     href={`mailto:${author.social.email}`}
-                    className="p-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors"
+                    className="p-3 bg-green-600/20 hover:bg-green-600 text-green-400 hover:text-white rounded-lg transition-all duration-300 backdrop-blur-sm"
                     whileHover={{ scale: 1.1, y: -2 }}
                     aria-label="Email"
                   >
@@ -164,7 +164,7 @@ const About: React.FC = () => {
                     href={author.social.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors"
+                    className="p-3 bg-purple-600/20 hover:bg-purple-600 text-purple-400 hover:text-white rounded-lg transition-all duration-300 backdrop-blur-sm"
                     whileHover={{ scale: 1.1, y: -2 }}
                     aria-label="Website"
                   >
@@ -181,10 +181,10 @@ const About: React.FC = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="flex justify-center"
             >
-              <div className="w-full max-w-md h-96 bg-gradient-to-br from-purple-400 via-purple-500 to-pink-500 rounded-2xl flex items-center justify-center text-white relative overflow-hidden">
+              <div className="w-full max-w-md h-96 bg-gradient-to-br from-purple-600 via-purple-800 to-indigo-900 rounded-2xl flex items-center justify-center text-white relative overflow-hidden">
                 {/* Abstract shapes for professional photo placeholder */}
                 <motion.div
-                  className="absolute top-1/4 left-1/4 w-20 h-20 bg-white/20 rounded-full blur-xl"
+                  className="absolute top-1/4 left-1/4 w-20 h-20 bg-white/10 rounded-full blur-xl"
                   animate={{
                     x: [0, 15, 0],
                     y: [0, -10, 0],
@@ -197,7 +197,7 @@ const About: React.FC = () => {
                   }}
                 />
                 <motion.div
-                  className="absolute bottom-1/4 right-1/4 w-24 h-24 bg-white/10 rounded-full blur-2xl"
+                  className="absolute bottom-1/4 right-1/4 w-24 h-24 bg-white/5 rounded-full blur-2xl"
                   animate={{
                     x: [0, -20, 0],
                     y: [0, 10, 0],
@@ -221,7 +221,7 @@ const About: React.FC = () => {
       </section>
 
       {/* Achievements */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-gray-800/30">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {achievements.map((stat, index) => (
@@ -234,12 +234,12 @@ const About: React.FC = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
                 <div 
-                  className="text-3xl lg:text-4xl font-bold text-purple-600 mb-2"
+                  className="text-3xl lg:text-4xl font-bold text-purple-400 mb-2"
                   style={{ fontFamily: 'Playfair Display' }}
                 >
                   {stat.number}
                 </div>
-                <div className="text-gray-600 font-medium">{stat.label}</div>
+                <div className="text-gray-300 font-medium">{stat.label}</div>
               </motion.div>
             ))}
           </div>
@@ -247,7 +247,7 @@ const About: React.FC = () => {
       </section>
 
       {/* Services */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-900">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             className="text-center mb-16"
@@ -257,12 +257,12 @@ const About: React.FC = () => {
             transition={{ duration: 0.6 }}
           >
             <h2 
-              className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6"
+              className="text-3xl lg:text-4xl font-bold text-white mb-6"
               style={{ fontFamily: 'Playfair Display' }}
             >
               How I Can Help Your Business
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
               Comprehensive consulting services designed to unlock your business potential 
               through strategic partnerships, intellectual property optimization, and 
               innovative digital marketing approaches.
@@ -275,7 +275,7 @@ const About: React.FC = () => {
               return (
                 <motion.div
                   key={index}
-                  className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
+                  className="bg-gray-800/30 backdrop-blur-sm border border-gray-700 rounded-xl p-8 hover:bg-gray-800/50 hover:border-gray-600 transition-all duration-300"
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -283,20 +283,20 @@ const About: React.FC = () => {
                   whileHover={{ y: -5 }}
                 >
                   <div className="flex items-center mb-6">
-                    <div className="p-3 bg-purple-100 rounded-lg mr-4">
-                      <IconComponent className="text-purple-600" size={24} />
+                    <div className="p-3 bg-purple-600/20 rounded-lg mr-4">
+                      <IconComponent className="text-purple-400" size={24} />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900">{service.title}</h3>
+                    <h3 className="text-xl font-bold text-white">{service.title}</h3>
                   </div>
                   
-                  <p className="text-gray-600 mb-6 leading-relaxed">
+                  <p className="text-gray-300 mb-6 leading-relaxed">
                     {service.description}
                   </p>
 
                   <div className="space-y-2">
                     {service.features.map((feature, featureIndex) => (
-                      <div key={featureIndex} className="flex items-center text-sm text-gray-700">
-                        <div className="w-2 h-2 bg-purple-600 rounded-full mr-3" />
+                      <div key={featureIndex} className="flex items-center text-sm text-gray-400">
+                        <div className="w-2 h-2 bg-purple-500 rounded-full mr-3" />
                         {feature}
                       </div>
                     ))}
@@ -309,10 +309,10 @@ const About: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-purple-600 to-pink-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-purple-900/50 via-indigo-900/30 to-gray-900">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h2 
-            className="text-3xl lg:text-4xl font-bold mb-6"
+            className="text-3xl lg:text-4xl font-bold text-white mb-6"
             style={{ fontFamily: 'Playfair Display' }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -322,7 +322,7 @@ const About: React.FC = () => {
             Ready to Accelerate Your Growth?
           </motion.h2>
           <motion.p 
-            className="text-xl mb-8 opacity-90 leading-relaxed"
+            className="text-xl mb-8 text-gray-300 leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -333,7 +333,7 @@ const About: React.FC = () => {
           </motion.p>
           <motion.a
             href={`mailto:${author.social.email}`}
-            className="inline-flex items-center px-8 py-4 bg-white text-purple-600 font-semibold rounded-lg hover:bg-gray-100 transition-all duration-300"
+            className="inline-flex items-center px-8 py-4 bg-purple-600 hover:bg-purple-700 text-white font-semibold rounded-lg transition-all duration-300"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

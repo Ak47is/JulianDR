@@ -35,7 +35,7 @@ const Home: React.FC = () => {
 
   if (loading) {
     return (
-      <Layout>
+      <Layout className="min-h-screen bg-gray-900">
         <div className="min-h-screen flex items-center justify-center">
           <motion.div
             className="flex items-center space-x-4"
@@ -65,7 +65,7 @@ const Home: React.FC = () => {
 
   return (
     <Layout>
-      {/* Hero Section */}
+      {/* Hero Section with Animated Background */}
       <Hero onScrollToBlogs={scrollToBlogs} />
 
       {/* Featured Blog Stack Section */}
@@ -75,7 +75,7 @@ const Home: React.FC = () => {
 
       {/* About Preview Section */}
       <motion.section 
-        className="py-24 bg-white"
+        className="py-24 bg-gray-900"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -83,7 +83,7 @@ const Home: React.FC = () => {
       >
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.h2 
-            className="text-3xl lg:text-4xl font-bold text-gray-900 mb-8"
+            className="text-3xl lg:text-4xl font-bold text-white mb-8"
             style={{ fontFamily: 'Playfair Display' }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -93,7 +93,7 @@ const Home: React.FC = () => {
             Ready to Transform Your Business?
           </motion.h2>
           <motion.p 
-            className="text-xl text-gray-600 mb-8 leading-relaxed"
+            className="text-xl text-gray-300 mb-8 leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -120,7 +120,7 @@ const Home: React.FC = () => {
             </motion.a>
             <motion.a
               href="mailto:julian@rozario.consulting"
-              className="inline-flex items-center justify-center px-8 py-4 border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white font-semibold rounded-lg transition-all duration-300"
+              className="inline-flex items-center justify-center px-8 py-4 border-2 border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white font-semibold rounded-lg transition-all duration-300"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
             >

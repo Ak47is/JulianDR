@@ -10,30 +10,30 @@ const Footer: React.FC = () => {
       name: 'LinkedIn',
       icon: Linkedin,
       href: 'https://linkedin.com/in/juliandrozario',
-      color: 'hover:text-blue-600'
+      color: 'hover:text-blue-400'
     },
     {
       name: 'Twitter',
       icon: Twitter,
       href: 'https://twitter.com/juliandrozario',
-      color: 'hover:text-blue-400'
+      color: 'hover:text-blue-300'
     },
     {
       name: 'Email',
       icon: Mail,
       href: 'mailto:julian@rozario.consulting',
-      color: 'hover:text-green-600'
+      color: 'hover:text-green-400'
     },
     {
       name: 'Website',
       icon: Globe,
       href: 'https://rozario.consulting',
-      color: 'hover:text-purple-600'
+      color: 'hover:text-purple-400'
     }
   ];
 
   return (
-    <footer className="bg-gray-900 text-white">
+    <footer className="bg-gray-950 text-white border-t border-gray-800">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -49,7 +49,7 @@ const Footer: React.FC = () => {
                 Julian D Rozario
               </motion.h3>
               <motion.p 
-                className="text-gray-300 mb-6 leading-relaxed"
+                className="text-gray-400 mb-6 leading-relaxed"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -100,7 +100,7 @@ const Footer: React.FC = () => {
                 Services
               </motion.h4>
               <motion.ul 
-                className="space-y-2 text-gray-300"
+                className="space-y-2 text-gray-400"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -136,7 +136,7 @@ const Footer: React.FC = () => {
                 Get In Touch
               </motion.h4>
               <motion.div 
-                className="space-y-3 text-gray-300"
+                className="space-y-3 text-gray-400"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -160,7 +160,7 @@ const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <motion.div 
-          className="border-t border-gray-800 py-6 text-center text-gray-400"
+          className="border-t border-gray-800 py-6 text-center text-gray-500"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
@@ -169,7 +169,7 @@ const Footer: React.FC = () => {
           <p>
             © {currentYear} Julian D Rozario. All rights reserved. Built with passion for innovation.
           </p>
-        </motion.div>
+        </div>
       </div>
     </footer>
   );

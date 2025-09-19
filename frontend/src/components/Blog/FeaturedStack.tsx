@@ -171,10 +171,10 @@ const FeaturedStack: React.FC<FeaturedStackProps> = ({ posts }) => {
 
                     {/* Visual Side */}
                     <div className="lg:p-8 flex items-center justify-center bg-gradient-to-br from-purple-50 to-pink-50">
-                      <div className="w-full h-full min-h-[300px] lg:min-h-[400px] bg-gradient-to-br from-purple-400 via-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-white relative overflow-hidden">
+                      <div className="w-full h-full min-h-[300px] lg:min-h-[400px] bg-gradient-to-br from-purple-600 via-purple-700 to-indigo-800 rounded-xl flex items-center justify-center text-white relative overflow-hidden">
                         {/* Abstract shapes */}
                         <motion.div
-                          className="absolute top-1/4 left-1/4 w-24 h-24 bg-white/20 rounded-full blur-xl"
+                          className="absolute top-1/4 left-1/4 w-24 h-24 bg-white/15 rounded-full blur-xl"
                           animate={{
                             x: [0, 20, 0],
                             y: [0, -10, 0],
