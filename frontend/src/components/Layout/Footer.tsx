@@ -169,7 +169,7 @@ const Footer: React.FC = () => {
           <p>
             © {currentYear} Julian D Rozario. All rights reserved. Built with passion for innovation.
           </p>
-        </div>
+        </motion.div>
       </div>
     </footer>
   );
