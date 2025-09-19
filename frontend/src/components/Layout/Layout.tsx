@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import Header from './Header';
+import GlassmorphicHeader from './GlassmorphicHeader';
 import Footer from './Footer';
 
 interface LayoutProps {
@@ -11,7 +11,7 @@ interface LayoutProps {
 const Layout: React.FC<LayoutProps> = ({ children, className = '' }) => {
   return (
     <div className="min-h-screen flex flex-col">
-      <Header />
+      <GlassmorphicHeader />
       
       <motion.main 
         className={`flex-grow ${className}`}
